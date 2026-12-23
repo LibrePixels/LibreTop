@@ -11,7 +11,7 @@ The monitor never changes server configuration, never restarts the server and
 never issues inference requests — it only reads `GET /metrics`. It is an
 independent read-only tool, not an official part of Strata or XeStrata.
 
-![primary layout](docs/screenshot.svg)
+<img src="docs/screenshots/01-overview.png" alt="LibreTop Overview screen — decode and prefill charts, hardware gauges, active context, conversation and expert cache panels, and the recent-requests table" width="100%">
 
 ## Features
 
@@ -50,6 +50,43 @@ independent read-only tool, not an official part of Strata or XeStrata.
   message on extremely small ones.
 - Mouse support: nav tabs, the Requests pager arrows, server rows and dialog
   buttons are clickable — keyboard and mouse drive the same actions.
+
+## Screenshots
+
+The screenshots below capture real operation against a live server running on
+an **Intel Arc Pro B70**, rendered in the default **Catppuccin Mocha** theme.
+The Overview screen is shown at the top of this page; click any image in the
+gallery for its full resolution.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/02-requests.png"><img src="docs/screenshots/02-requests.png" alt="Requests screen — paginated request history with a per-request detail panel" width="100%"></a><br>
+      <b>Requests</b> — paginated history &amp; detail panel
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/03-cache.png"><img src="docs/screenshots/03-cache.png" alt="Cache screen — conversation cache, expert cache, prefix reuse and disk cache" width="100%"></a><br>
+      <b>Cache</b> — conversation, expert &amp; prefix caches
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/04-hardware.png"><img src="docs/screenshots/04-hardware.png" alt="Hardware screen — historical GPU, VRAM, temperature, power, CPU, RAM and disk charts" width="100%"></a><br>
+      <b>Hardware</b> — historical telemetry charts
+    </td>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/05-history.png"><img src="docs/screenshots/05-history.png" alt="History screen — monitor session versus server totals with derived statistics" width="100%"></a><br>
+      <b>History</b> — monitor session vs. server totals
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="docs/screenshots/06-servers.png"><img src="docs/screenshots/06-servers.png" alt="Servers screen — manage this monitor's own server list" width="100%"></a><br>
+      <b>Servers</b> — manage the server list
+    </td>
+    <td width="50%"></td>
+  </tr>
+</table>
 
 ## Installation
 

@@ -34,6 +34,6 @@ logs/
 *.tmp
 tmp/
 
-# Screenshots / temp artifacts — the README screenshot in docs/ is kept
+# Screenshots / temp artifacts — the README screenshots in docs/screenshots/
+# are PNG captures and are kept; only stray SVG artifacts are ignored
 *.svg
-!docs/screenshot.svg

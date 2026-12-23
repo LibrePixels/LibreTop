@@ -36,8 +36,13 @@ request history, monitor session vs. server totals.
 4. **Bounded memory.** All histories are bounded (500 request records, ring
    buffers sized from config). Never introduce unbounded growth (no id sets
    that outlive the buffers they mirror).
-5. **Privacy.** Fixtures and screenshots must be anonymized (model/GPU/CPU
-   names genericized) — captured from real servers but never publishing them.
+5. **Privacy.** Test fixtures must remain anonymized (model/GPU/CPU names
+   genericized) — they are captured from real servers and are never published.
+   Presentation screenshots (the README gallery) must never expose sensitive
+   data, private addresses, credentials or personal information; real model
+   names, GPU types, operational metrics and localhost addresses are allowed
+   there when the project owner has explicitly approved the capture (the
+   v1.0.0 screenshots — Intel Arc Pro B70, Catppuccin Mocha — are approved).
    The user's `config.toml` is gitignored; never commit it, never move it, and
    never modify it as part of a task.
 6. **No git operations without explicit approval** (init/commit/tag/push).
