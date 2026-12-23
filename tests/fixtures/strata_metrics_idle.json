@@ -1,0 +1,23 @@
+{
+ "engine": {
+  "model": "anon-model-3b",
+  "max_context": 32768,
+  "version": "0.1.84",
+  "gen": 1
+ },
+ "live": {
+  "state": "idle",
+  "queued": 0
+ },
+ "requests": [],
+ "conversation_cache": {
+  "enabled": false
+ },
+ "hardware": {},
+ "hardware_static": {},
+ "totals": {
+  "requests": 0
+ },
+ "history": {},
+ "time": 1700000000.0
+}

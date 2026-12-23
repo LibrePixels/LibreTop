@@ -1,0 +1,43 @@
+# LibreTop — example configuration.
+#
+# Copy this file to `config.toml` and adjust it to your servers:
+#
+#     cp config.example.toml config.toml
+#
+# The monitor looks for `config.toml` in $LIBRETOP_CONFIG, the current
+# directory, the project directory, then ~/.config/libretop/ — and
+# servers can equally be added, edited and removed from the Servers screen
+# (key `6`), which saves the file atomically for you.
+#
+# The monitor only ever reads `GET /metrics`; it never changes your server
+# configuration, never restarts it and never issues inference requests.
+
+[monitor]
+# Poll interval in seconds (0.2 minimum).
+refresh_interval = 1.0
+# Starting theme; `t` cycles through all eight. One of:
+# "catppuccin-mocha" (default), "catppuccin-macchiato", "dracula",
+# "tokyo-night", "nord", "gruvbox-dark", "one-dark", "github-dark".
+theme = "catppuccin-mocha"
+# Which [servers.*] entry to show on startup.
+default_server = "strata"
+# Capacity of the in-memory speed history ring buffers per server.
+history_samples = 300
+# HTTP timeout for /metrics requests, in seconds.
+request_timeout = 2.0
+# Stable peak-hold chart scale maxima (tok/s) for the decode / prefill
+# charts. The axis maximum only grows to fit the data and resets on
+# server restart, model change, or manually with the "S" key.
+decode_scale_max = 200.0
+prefill_scale_max = 3000.0
+
+# Example servers — the classic localhost defaults of both engines.
+# Replace the URLs with your own endpoints (http:// or https://, host,
+# optional port); add as many [servers.*] entries as you like.
+[servers.strata]
+name = "Strata"
+url = "http://127.0.0.1:8081"
+
+[servers.xestrata]
+name = "XeStrata"
+url = "http://127.0.0.1:8082"
